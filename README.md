@@ -15,7 +15,9 @@ Description of Dataset: The dataset covers each measured parameter, including po
 Python, pandas, NumPy, Matplotlib, Seaborn, Plotly, and Jupyter Notebook <br>
 ## 5. Main findings
 NO2 concentrations peak around 6-7AM, decline, and then rise again from 5PM to midnight. AQI has a very strong positive correlation with a parameter's maximum concentration. NO2 levels decline in the summer months but rise in the winter months while PM2.5 levels stay low year round unless there is an event that causes the concentration to rise such a smoke from fireworks or wildfires.<br>
+
 ## 6. Repository Notes
-In my repository I have included my written report, my oral presentation slides, my jupter notebook files (ipynb and html format), and my cleaned dataset. <br>
+In my repository I have included a folder with everything related to my final project: my written report, my oral presentation slides, my jupter notebook files (ipynb and html format), and my cleaned dataset. I also included a folder with my materials from part 2 which includes the jupyter notebook files from part 1 and 2 (ipynb and html files), the slide presentation, and the cleaned dataset. 
 ## 7. Acknowledgements
-I would like to acknowledge my professor Dr. Nerolu for all her help as well as my brother Jaeden Clark for his feedback on my preliminary data analysis. All of the work in this project is my own as it was an indivual project.
+I would like to acknowledge my professor Dr. Nerolu for all her help as well as my brother Jaeden Clark for his feedback on my preliminary data analysis. All of the work in this project is my own as it was an individual project. For project two, I would like to acknowledge my group members Taylor Rowland, Madan Timilsina, and Etienne Isidore for their work on the project. I did everything on slide 3 where I looked into the rating of a movie and how it corresponds with a movie's chance of being a blockbuster.
+
